@@ -94,6 +94,12 @@ export const christmas = {
   } satisfies L,
   meta: { it: 'Periodo natalizio · max 10 persone', en: 'Christmas season · max 10 people' } satisfies L,
   shots: [
+    { key: 'laboratori/albero', alt: { it: 'Albero di Natale illuminato di fiori di carta bianchi e rossi, con un grande fiocco rosso in cima', en: 'Lit Christmas tree made of white and red paper flowers, topped by a large red bow' } },
+    { key: 'laboratori/albero-fiore-rosso', alt: { it: 'Primo piano di un fiore di carta velina rossa tra fiori bianchi illuminati dall’interno', en: 'Close-up of a red tissue-paper flower among white flowers lit from within' } },
+    { key: 'laboratori/albero-fiore-bianco', alt: { it: 'Primo piano dei fiori di carta bianca dell’albero, attraversati dalla luce', en: 'Close-up of the white paper flowers on the tree, with light shining through' } },
+    { key: 'laboratori/albero-mani-fiore', alt: { it: 'Due mani modellano un grande fiore di carta velina bianca', en: 'Two hands shaping a large white tissue-paper flower' } },
+    { key: 'laboratori/albero-struttura', alt: { it: 'Mani che fissano i fiori di carta alla struttura metallica dell’albero', en: 'Hands fastening paper flowers to the tree’s wire frame' } },
+    { key: 'laboratori/albero-montaggio', alt: { it: 'Mani che aggiungono un fiore rosso tra i fiori bianchi dell’albero', en: 'Hands adding a red flower among the white flowers of the tree' } },
     { key: 'laboratori/officina-3', alt: { it: 'Una casetta di carta traforata illuminata dall’interno', en: 'A cut-out paper house lit from the inside' } },
     { key: 'laboratori/officina-15', alt: { it: 'Ghirlanda di carta bianca con pompon rossi e verdi appesa a una porta', en: 'White paper garland with red and green pompoms hanging on a door' } },
     { key: 'laboratori/officina-16', alt: { it: 'Alberelli e decorazioni di carta piegata con cordino, nastri e rametti verdi', en: 'Folded paper trees and decorations with twine, ribbons and green sprigs' } },

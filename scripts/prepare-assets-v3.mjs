@@ -17,6 +17,8 @@ const SRC = process.env.NEW_SOURCE ?? 'C:/Users/D3t3c/Desktop/Sito Claudiaaa';
 const SRC3 = process.env.NEW_SOURCE_3 ?? 'C:/Users/D3t3c/Desktop/Nuova cartella (2)';
 /** prefisso "DESK:" nelle chiavi sotto = file direttamente sul Desktop */
 const DESK = process.env.DESKTOP_DIR ?? 'C:/Users/D3t3c/Desktop';
+/** cartella "Nuove foto Claudia D'andrea": foto del 09/12/2026 (prefisso "N4:" nelle chiavi sotto) */
+const SRC4 = process.env.NEW_SOURCE_4 ?? "C:/Users/D3t3c/Desktop/Nuove foto Claudia D'andrea";
 const OUT = path.resolve('src/assets/photos');
 const MAX_EDGE = 2400;
 
@@ -72,11 +74,18 @@ const PHOTOS = {
   'laboratori/officina-17': 'DESK:WhatsApp Image 2026-11-24 at 11.43.31.jpeg',
   // Paper lamps: lampada con figura dal cappello a fiore, su fondo nero
   'lavori/lampada-cappello': 'DESK:WhatsApp Image 2026-11-25 at 16.01.19.jpeg',
+  // Laboratori · Christmas lights: albero di fiori di carta illuminato e la sua lavorazione
+  'laboratori/albero': 'N4:WhatsApp Image 2026-12-09 at 10.35.07 (1).jpeg',
+  'laboratori/albero-fiore-rosso': 'N4:WhatsApp Image 2026-12-09 at 10.35.07 (6).jpeg',
+  'laboratori/albero-fiore-bianco': 'N4:WhatsApp Image 2026-12-09 at 10.35.07 (5).jpeg',
+  'laboratori/albero-mani-fiore': 'N4:WhatsApp Image 2026-12-09 at 10.34.55.jpeg',
+  'laboratori/albero-struttura': 'N4:WhatsApp Image 2026-12-09 at 10.35.06 (2).jpeg',
+  'laboratori/albero-montaggio': 'N4:WhatsApp Image 2026-12-09 at 10.34.57.jpeg',
   // Sfondi: fiori di carta su fondo scuro
 };
 
 for (const [key, rel] of Object.entries(PHOTOS)) {
-  const srcFile = rel.startsWith('DESK:') ? path.join(DESK, rel.slice(5)) : rel.startsWith('N3:') ? path.join(SRC3, rel.slice(3)) : path.join(SRC, rel);
+  const srcFile = rel.startsWith('N4:') ? path.join(SRC4, rel.slice(3)) : rel.startsWith('DESK:') ? path.join(DESK, rel.slice(5)) : rel.startsWith('N3:') ? path.join(SRC3, rel.slice(3)) : path.join(SRC, rel);
   if (!fs.existsSync(srcFile)) {
     console.log('– salto (file sorgente non più presente, foto già importata):', key);
     continue;
